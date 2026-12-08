@@ -1,0 +1,11 @@
+torch
+torchaudio
+numpy
+soundfile
+pyyaml
+silero-vad
+faster-whisper
+transformers
+sentencepiece
+kokoro>=0.9
+tqdm

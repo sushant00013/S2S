@@ -1,0 +1,26 @@
+sample_rate: 16000
+
+# Placeholder settings: Whisper aur M2M-100 ko Khasi/Garo nahi aati.
+# Skeleton mein Whisper khud bhasha pehchanega (null) aur MT ke liye "hi" use hoga.
+# Fine-tuning ke baad ye language-wise badal jayega.
+languages:
+  garo:
+    whisper_lang: null
+    m2m_src: hi
+  khasi:
+    whisper_lang: null
+    m2m_src: hi
+
+asr:
+  model_size: small
+  device: cpu
+  compute_type: int8
+
+mt:
+  model_name: facebook/m2m100_418M
+  target_lang: en
+
+tts:
+  lang_code: a
+  voice: af_heart
+  gap_seconds: 0.3
